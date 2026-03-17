@@ -1,0 +1,32 @@
+   ▲ Next.js 15.5.12 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.6.62:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Compiled middleware in 143ms
+ ✓ Ready in 1228ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s
+ GET / 200 in 5009ms
+ GET / 200 in 121ms
+ ✓ Compiled /favicon.ico in 229ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 499ms
+ GET / 200 in 123ms
+ ✓ Compiled /api/chat in 297ms
+ POST /api/chat 200 in 9528ms
+ ✓ Compiled in 104ms
+ GET / 200 in 136ms
+ POST /api/chat 200 in 12422ms
+ GET / 200 in 98ms
+ GET / 200 in 78ms
+ POST /api/chat 200 in 11700ms
+ ✓ Compiled in 99ms
+ GET / 200 in 87ms
+ POST /api/chat 200 in 16430ms
+ GET / 200 in 98ms
+ GET / 200 in 85ms
+ POST /api/chat 200 in 27543ms
+ ✓ Compiled in 89ms
+ GET / 200 in 95ms
+ POST /api/chat 200 in 15479ms
